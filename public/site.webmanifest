@@ -1,1 +1,1 @@
-{"name":"KUROKI","short_name":"KUROKI","description":"Software y productos digitales","start_url":"/","display":"standalone","background_color":"#f7f5f0","theme_color":"#f15a24","icons":[{"src":"/logo.png","sizes":"1711x399","type":"image/png"}]}
+{"name":"KUROKI","short_name":"KUROKI","description":"Software y productos digitales","start_url":"/","display":"standalone","background_color":"#f7f5f0","theme_color":"#f15a24","icons":[{"src":"/favicon.svg","sizes":"any","type":"image/svg+xml"}]}
