@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kuroki.pe/sitemap.xml
